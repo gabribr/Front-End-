@@ -1,0 +1,25 @@
+#logo{text-align: center;}
+.content{text-align: center;}
+#nav_menu{margin-top: 4%;}
+#nav{display: flex;list-style-type: none;gap: 30px;font-size: 25px;margin-left: 35%;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+.img3{height: auto;width: 750px;position: relative;
+left: 27%;}
+.dec1{font-size: 50px;text-align: center;}
+.dec2{font-size: 25px;}
+
+.img1{position: relative;
+    top: -880px;
+left: 8%;
+width: 350px;
+height: auto    ;}
+.img2{position: relative;
+    top: -882px;
+left: 8%;
+width: 350px;
+height: auto    ;}
+.img4{position: relative;
+    top: -1655px;
+left: 68%;
+margin: 0%;
+width: 350px;
+height: auto    ;}

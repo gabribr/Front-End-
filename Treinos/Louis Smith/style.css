@@ -1,0 +1,285 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    
+    
+}
+#menu-nav{
+    display: flex;
+    position: sticky;
+    top: 0;
+    flex-direction: column;
+    text-align: center;
+    width: 329px;
+    height: 878px;
+}
+#nav-list{
+    list-style: none;
+    padding: 40px;
+    padding-top: 25pxx;
+    width: 329px;
+    height: 878px;
+    margin: 0px;
+}
+.img-menu{
+    height: 160px;
+    width: 160px;
+    overflow:hidden;
+    border-radius: 150px;
+    position: relative;
+    left: 80px;
+}
+.img-perfil{
+    width: 160px;
+    height: auto;
+    position: relative;
+    top: -40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 0px;
+    
+}
+.Contact{
+    padding-bottom: 150px;
+}
+.txt-menu:hover{
+    text-decoration:underline;
+    
+}
+.txt-menu{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    
+    padding-bottom: 15px;
+    margin: 0px;
+
+}
+.txt-titulo{
+    font-size: 24px;
+    margin: 0px;
+}
+.banner{
+    display: flex;
+    padding-left: 125px;
+    margin: 0px;
+}
+.div-img{
+    width: 890.94px;
+    height: 1020px;
+    overflow: hidden;
+    position: relative;
+    top: -50px;
+    left: -35px;
+    
+}
+.banner-img{
+    width: 750.94px;
+    height: auto;
+    position: relative;
+    top: -50px;
+    left: -50px;
+
+    
+}
+.txt-banner{
+    margin-left: 35px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.8;
+    margin-top: 250px;
+}
+.txt-f{
+    color: #999999;
+}
+.txt-banner > p{
+    margin: 0;
+}
+.title-banner{
+    font-size: 40px;
+    color: black;
+    margin: 0;
+}
+span{color: #ccb78f;}
+.tela{
+    display: block;
+}
+.img-in{
+    width: 222px;
+    height: 200px;
+    overflow: hidden;
+    
+    
+}
+.img-in > img:hover{
+    filter: brightness(60%);
+    
+    
+
+}
+.img-ins1{
+    width: auto;
+    height: 200px;
+    position: relative;
+    left: -30px;
+
+    
+}
+.img-ins2{
+    width: auto;
+    height: 200px;
+    position: relative;
+    left: -70px;
+
+    
+}
+.img-ins3{
+    width: 222px;
+    height: auto;
+    position: relative;
+   
+    top: -60px;
+
+    
+}
+.img-ins4{
+    width: auto;
+    height: 200px;
+    position: relative;
+    left: -30px;
+
+    
+}
+.img-ins5{
+    width:auto;
+    height: 350px;
+    position: relative;
+
+    top: -80px;
+
+    
+}
+.Instagram{
+    display: flex;
+    padding-left: 10%;
+}
+.follow-instagram{
+    padding-bottom: 50px;
+}
+.txtins{
+    padding-left: 40%;
+    padding-bottom: 50px;
+}
+footer{
+    background-color: #242423;
+    width: 99.90%;
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    display: flex;
+}
+.img-inf{
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    
+    
+}
+.img-insf1{
+    width: auto;
+    height: 100px;
+    position: relative;
+    left: -20px;
+
+    
+}
+.img-insf2{
+    width: auto;
+    height: 100px;
+    position: relative;
+    left: -35px;
+
+    
+}
+.img-insf3{
+    width: 101px;
+    height: auto;
+    position: relative;
+   
+    top: -30px;
+
+    
+}
+.img-insf4{
+    width: auto;
+    height: 100px;
+    position: relative;
+    left: -30px;
+
+    
+}
+.img-insf5{
+    width:auto;
+    height: 200px;
+    position: relative;
+
+    top: -40px;
+
+    
+}
+.img-insf6{
+    width:auto;
+    height: 100px;
+    position: relative;
+    left: -10px;
+}
+.Instagramf{
+    display: flex;
+    
+    flex-wrap: wrap;
+    width: 358px;
+    flex-direction:row;
+}
+.f{
+    background-color: #242423;
+    width: 99.90%;
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    display: flex;
+    text-align: center;
+}
+.final{
+    width: 100%;
+    text-align: center;
+}
+.Photos{
+    text-align: center;
+    padding-left: 10%;
+    color: white;
+}
+.Sigtature{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+}
+.icimg{
+    width: 24px;
+    height: 26px;
+}
+.icul{
+    width: 24px;
+    height: 26px;
+    padding-right: 25px;
+}
+.icons{
+    padding: 0;
+    display: flex;
+    list-style: none;
+}

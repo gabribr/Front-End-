@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'minhafonte';
+    src: url('fontes/minhafonte.ttf');
+}
+
+
+body{background-image:url(Background.avif); background-size: cover;}
+h1{color:#000000;font-size:75px;text-align: center;}
+
+p{color:#000000;font-size:25px;text-align: center;}
+#Python{ margin-left: 1700px;}

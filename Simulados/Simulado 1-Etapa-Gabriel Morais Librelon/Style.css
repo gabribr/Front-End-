@@ -1,0 +1,92 @@
+*{
+    font-family: "Poppins", sans-serif; ;
+    padding: 0;
+    margin: 0;
+}
+    #headleft{
+        width: 20%;
+        height: 75px;
+        display: inline-block;
+        padding-left: 300px;
+        background-color: black;
+        color: white;
+        font-size: 25px;
+        vertical-align: middle;
+    }
+    #headrigt{
+        width: 56%;
+        background-color: white;
+        font-size: 15px;
+        display: inline-block;
+        height: 75px;
+        vertical-align: middle;
+    }
+    ul{
+    list-style: none;
+    padding-top: 25px;
+    
+    }
+    #menu{display: inline-block;
+    padding-left:40px ;
+    
+    }
+    
+    #head{width: 100%;
+    
+    }
+    #title{
+        font-size: 20px;
+        padding-left: 60%;
+        vertical-align: middle; 
+        padding-top: 10px;
+    }
+    
+#ponta{padding-left: 250px;}
+#imgprincipal{
+    width: 85%;
+    height: auto;
+    
+    position: relative;
+    left: 100%;
+    bottom: 69%;
+    
+    
+}
+#imagem-principal{
+    width: auto;
+    height: 750px;
+    
+    
+    
+}
+#txtesquerda{
+background-color: black;
+width: 15%;
+height: 750px;
+color:white;
+
+
+
+}
+h1{font-size: 70px;
+width: 1000%;
+color: white;
+padding-top: 20px;
+padding-bottom: 40px;
+
+
+}
+h5{text-align: center;}
+h2{padding-left: 20px;
+padding-bottom: 30px;}
+button{margin-left: 80px;
+background-color: #7f8100;
+width: 100px ;
+height: 50px;
+color: white;
+
+
+}
+.rodape{
+    margin-left: 100px;
+}

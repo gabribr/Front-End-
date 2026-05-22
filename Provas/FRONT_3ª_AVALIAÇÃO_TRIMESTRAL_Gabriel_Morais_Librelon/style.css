@@ -1,0 +1,123 @@
+ul{ display: inline-block;
+    list-style-type: none;
+}
+li{display: inline-block;
+margin-right: 30px;
+
+
+}
+#header-a{background-color: #adffa2;
+width: 45%;
+text-align: right;
+height: 7vh;
+margin: 0;
+padding: 0;
+display: inline-block;
+vertical-align: center;
+}
+#header-b{
+    display: inline-block;
+    height: 3vh;
+    padding: 0;
+    margin: 0;
+    width: 45%;
+    text-align: center ;
+    
+}
+#ponta{margin-left: 150px;}
+body{
+    padding: 0;
+    margin: 0;
+}
+.banner{width: 100%;
+;
+
+}
+.img-banner{
+    width: 40%;
+   display: inline-block;
+   margin: 2.5%
+}
+#meio{width: 100%;
+    background-color: #002900;
+    margin: 0;
+    padding: 0;
+}
+.txt-banner{display: inline-block;
+position: relative;
+top: -50px;
+
+
+
+}
+button{width: 150px;
+margin-right: 50px;
+height: 50px;
+font-weight: bolder;
+font-size: 25px;
+color: black;
+background-color: #bbbbbb;
+border: none;
+}
+h1{font-size: 100px;
+color: white;
+}
+h3{
+    color: white;
+}
+.rodape{
+    color: black;
+    font-size: 15px ;
+    text-align: center;
+    padding-top: 25px;
+}
+#final{
+    background-color: #adffa2;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    bottom: 25px;
+    height:250px;
+}
+.o-rodape{
+    display: block;
+    font-size: 30px;
+    margin-top:25px;
+}
+#direita{display: inline-block;
+    margin-left: 75px;
+
+}
+#meioca{display: inline-block;
+margin-left: 250px;
+
+
+
+}
+#esquerda{display: inline-block;
+    margin-left: 250px;
+
+
+}
+.botão-especial{border-radius: 150px;
+width: 250px;
+height: 80px;
+text-align: center;
+position: relative;
+    bottom: 50px;
+    left: 100px;
+    border: solid 2px;
+    background-color: azure ;
+}
+.botão-especial1{
+    border-radius: 150px;
+    width: 250px;
+    height: 80px;
+    text-align: center;
+    position: relative;
+    bottom: 50px;
+    left: 100px;
+    background-color: azure ;
+    border: solid 2px;
+    
+}

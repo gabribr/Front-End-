@@ -1,0 +1,222 @@
+#menu{list-style: none;
+    display: flex;
+    ;
+}
+
+header{position: sticky;
+    top: 0;
+}
+#pontamenu{
+padding-left: 16.6%;
+
+
+
+}
+
+li{padding-right: 50px;font-size: 25px;
+padding-top: 25px;}
+.menudiv{
+background-color: white;
+height: 13%;
+
+
+}
+body{
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5;
+}
+
+#logo{
+
+
+padding-left: 250px;
+padding-right: 0px;
+
+}
+#logoimg{
+    width: 66.81px;
+    height: 79.38;
+    vertical-align: middle;
+}
+a{text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+a:hover{
+    color: #0099ff;
+}
+#menu2{
+    margin-left: 250px;
+}
+#img-head{
+    padding-top: 0px;
+    padding-left: 175px;
+    padding-right: 175px;
+    width: 1350px;
+}
+#titulo{position: absolute;
+    bottom: 45%;
+    left: 37%;
+    font-size: 72px;
+    font-family: "Playfair Display", serif;
+    color: hsl(0, 0%, 100%);
+    
+    line-height: 1.5em;
+    font-weight: 400;
+    box-sizing: border-box;
+    letter-spacing: 10.8px;
+    
+}
+#subtitulo{position: absolute ;
+    bottom: 43%;
+    left: 42%;
+    font-size: 18px;
+    color: hsl(0, 0%, 100%);
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5em;
+    font-weight: 400;
+}
+#img-menu{
+
+    position: absolute;
+    top: 120px;
+    left: 265px;
+    height:auto;
+    width: 1350px;
+}
+#subtitulo-menu{
+    position: absolute ;
+    bottom: 40%;
+    left: 42%;
+    font-size: 18px;
+    color: hsl(0, 0%, 100%);
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5em;
+    font-weight: 500;
+}
+#titulo-menu{position: absolute;
+    bottom: 40%;
+    left: 32%;
+    font-size: 72px;
+    color: hsl(0, 0%, 100%);
+    font-family: "Playfair Display", serif;
+    line-height: 1.5em;
+    font-weight: 500;
+}
+#sec02{
+    width: 60%;
+    margin: auto;
+}
+#titulo-sec02{
+    font-size: 48px;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    width: 390px;
+    height: 216px;
+    margin-top: 150px;
+    margin-left: 50px;
+}
+.esquerda{
+    display: inline-block;
+    width: 48%;
+    
+}
+.direita{
+    display: inline-block;
+    width: 48%;
+    text-align: center;
+    height: 1175px;
+    background-color: #faf5f0;
+    vertical-align: middle;
+}
+#titulo-menu-sec02{
+    font-size: 21px;
+    font-family:"Playfair Display", serif;
+    margin-bottom: 50px;
+    margin-top: 150px;
+    font-style: italic;
+    font-weight: 400;
+}
+
+#txt-sec02{
+    font-size: 15px;
+    color: #7777;
+    line-height: 30px;
+    height: 150px;
+    width: 390px;
+    font-weight: 400;
+}
+.title-menu{font-weight: bolder ;
+padding-bottom: 25px;
+font-size: 15px;
+
+}
+.txt-menu{
+color: #7777;
+font-size: 15px;
+padding-bottom: 25px;
+}
+#button{
+    background-color: #ad9966;
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    border-color: #ad9966;
+    font-size: 15px;
+    color: #ffffff;
+}
+#button-txt{font-size: 20px;
+    padding: auto;
+
+}
+#button:hover{
+    background-color: #ffffff;
+    border: solid;
+    border-color: #ad9966 ;
+    text-align: center;
+    width: 200px;
+    height: 50px;
+    font-size: 15px;
+    color:#ad9966;
+    
+
+}
+#img-galery-1{
+    position: relative;
+    left: 23%;
+}
+#img-galery-2{
+    position: relative;
+    left: 54%;
+    top: -450px ;
+}
+#img-galery-3{
+    position: relative;
+    left: 28.2%;
+    bottom: 540px;
+}
+#img-galery-4{
+    position: relative;
+    left: 54%;
+    top: -950px ;
+}
+#event-name{
+    width: 535px;
+    margin-top: 150px;
+
+
+}
+input{
+    height: 38px;
+    margin-top:30px ;
+    margin-bottom: 30px;
+}
+form{display:flex;
+flex-direction: column;
+vertical-align: middle;
+
+}
+#event-date{width: 216px;}
